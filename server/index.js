@@ -82,17 +82,6 @@ app.use(errorHandler);
 
 
 
-//Previous one
-//Start Server
-// app.listen(PORT, () => {
-//   console.log(`Server running on http://localhost:${PORT}`);
-// });
-
-
-
-
-
-
 
 // const path = require("path");
 

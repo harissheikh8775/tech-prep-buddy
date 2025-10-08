@@ -60,7 +60,7 @@ const CHECKLIST_DATA = [
     icon: "📄",
     title: "Resume & Branding",
     items: [
-      "1-page FAANG-optimized Resume",
+      "1-page  -optimized Resume",
       "LinkedIn Profile with Project Links & Summary",
       "Resume peer-reviewed or mentor-reviewed",
       "GitHub pinned repos with clean structure",
@@ -94,7 +94,7 @@ const CHECKLIST_DATA = [
 ];
 
 function getInitialState() {
-  const saved = localStorage.getItem("faangChecklist");
+  const saved = localStorage.getItem(" Checklist");
   if (saved) return JSON.parse(saved);
   // Default: all unchecked
   return Object.fromEntries(
@@ -105,12 +105,12 @@ function getInitialState() {
   );
 }
 
-export default function FaangChecklist() {
+export default function  Checklist() {
   const [open, setOpen] = useState(CHECKLIST_DATA.map((_, i) => i === 0));
   const [checked, setChecked] = useState(getInitialState);
 
   useEffect(() => {
-    localStorage.setItem("faangChecklist", JSON.stringify(checked));
+    localStorage.setItem(" Checklist", JSON.stringify(checked));
   }, [checked]);
 
   const handleToggleSection = (idx) => {
@@ -133,7 +133,7 @@ export default function FaangChecklist() {
 
   return (
     <div className="max-w-3xl mx-auto py-10 px-2 md:px-0">
-      <h1 className="text-3xl md:text-4xl font-bold text-center mb-2 text-indigo-800">FAANG Interview Preparation Checklist</h1>
+      <h1 className="text-3xl md:text-4xl font-bold text-center mb-2 text-indigo-800">  Interview Preparation Checklist</h1>
       <h2 className="text-lg md:text-xl text-center text-slate-600 mb-8">Your interactive roadmap to ace tech interviews</h2>
       <div className="space-y-5">
         {CHECKLIST_DATA.map((section, idx) => {
